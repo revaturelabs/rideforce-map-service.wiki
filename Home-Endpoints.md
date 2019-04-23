@@ -1,8 +1,7 @@
 # RideForce Maps Service
+This service handles requests for distance and duration of two addresses as well as storing a list of the User's favorite addresses in the database.
 
-This service handles the following endpoints (see the API documentation in
-the gateway service repository for all endpoints and their explanations):
-
+## Endpoints
 - `/location`
 - `/route`
 - `/favoritelocations`
