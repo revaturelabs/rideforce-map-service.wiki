@@ -7,4 +7,4 @@ the gateway service repository for all endpoints and their explanations):
 - `/route`
 - `/favoritelocations`
 
-## [Environment variables](https://github.com/revaturelabs/rideshare-map-service#environment-variables)
+## [Environment variables](https://github.com/revaturelabs/rideshare-map-service/wiki/Environment-Variables)
